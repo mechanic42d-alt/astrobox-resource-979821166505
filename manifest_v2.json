@@ -1,0 +1,47 @@
+{
+  "item": {
+    "id": "979821166505",
+    "restype": "watchface",
+    "name": "紫光路标",
+    "description": "琥珀色灯带围住紫色点阵，玻璃棱镜下的箭头从左向右亮起，像夜路上的转向灯。\n\n上排显示小时，下排显示分钟，顶部显示月日。亮屏时箭头从左向右点亮再渐暗，每1.6秒循环一次。息屏保留时间和月日。",
+    "preview": [
+      "media/1.jpg",
+      "media/2.jpg",
+      "media/3.jpg"
+    ],
+    "icon": "media/icon.webp",
+    "cover": "media/cover.jpg",
+    "author": [
+      {
+        "name": "914173667",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.3",
+      "file_name": "downloads/band10.mwz",
+      "versionCode": 65539
+    },
+    "xmb10nfc": {
+      "version": "1.0.3",
+      "file_name": "downloads/band10-xmb10nfc.mwz",
+      "versionCode": 65539
+    },
+    "xmb11": {
+      "version": "1.0.3",
+      "file_name": "downloads/band11.mwz",
+      "versionCode": 65539
+    },
+    "xmb11nfc": {
+      "version": "1.0.3",
+      "file_name": "downloads/band11-xmb11nfc.mwz",
+      "versionCode": 65539
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
